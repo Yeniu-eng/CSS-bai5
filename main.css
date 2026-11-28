@@ -1,0 +1,163 @@
+.outside {
+    border: 4px dotted blue;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px;
+}
+
+.middle {
+    border: 3px dashed red;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.inner {
+    border: 2px solid green;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    font-size: 28px;
+}
+body {
+    background: #EEE;
+    line-height: 1.5em;
+    font-size: 24pt;
+}
+
+.lang {
+    border: 1px #AAA;
+    border-radius: 20pt;
+    background: #CCC;
+    padding: 10pt 5pt;
+}
+
+.php {
+    font-family: "Times New Roman", Times, serif;
+}
+
+.js {
+    font-style: normal;
+}
+
+.csharp {
+    font-weight: bold;
+}
+
+.java {
+    font-family: "Times New Roman", Times, serif;
+}
+.left, .right, .center {
+    width: 120px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    padding: 10px;
+    background: CornflowerBlue;
+    border-radius: 5px;
+    text-shadow: 0px 0px 5px white;
+}
+
+.left {
+    float: left;
+    margin-right: 10px;
+}
+
+.right {
+    float: right;
+    margin-left: 10px;
+}
+
+.center {
+    margin: 0 auto;
+}
+
+.menu-page h1 {
+    text-align: center;
+    color: rgb(110, 42, 42);
+    font-family: Arial;
+}
+
+.menu {
+    width: 1200px;
+    height: 50px;
+    margin: auto;
+    background-color: #CCC;
+}
+
+.menu ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.menu ul li {
+    float: left;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    padding: 0 20px;
+    font-family: Arial;
+    color: #000;
+    font-size: 14px;
+    line-height: 50px;
+    display: block;
+}
+
+.menu ul li a:hover {
+    background-color: #333;
+    color: #FFF;
+    line-height: 48px;
+    border-bottom: 2px solid #F00;
+}
+/* --- Bài 2.3.2: Menu ngang hai cấp --- */
+.menu_ngang {
+    width: 960px;
+    height: 50px;
+    background-color: #CCC;
+}
+
+.menu_ngang ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    float: left;
+}
+
+.menu_ngang ul li {
+    float: left;
+    position: relative;
+}
+
+.menu_ngang ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 0 20px;
+    line-height: 50px;
+    border-right: 1px solid #333;
+    display: block;
+}
+
+.menu_ngang ul li ul {
+    position: absolute;
+    background-color: #ccc;
+    display: none;
+    width: 110%;
+}
+
+.menu_ngang ul li ul li a {
+    border-right: none;
+    border-bottom: 1px solid #FFF;
+    line-height: 30px;
+    display: block;
+    text-align: left;
+    width: 100%;
+}
+
+.menu_ngang ul li ul li a:hover {
+    font-weight: bold;
+}
+
+.menu_ngang ul li:hover ul {
+    display: block;
+}
